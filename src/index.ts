@@ -1,4 +1,3 @@
-import { Animal, Owl } from "./polymorphism";
+import { builderClient } from './creational_patterns/examples'
 
-let owl: Animal = new Owl();
-owl.Speak()
+builderClient()
