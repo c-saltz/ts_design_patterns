@@ -1,18 +1,24 @@
-import { AmericanOriginFruitFactory, AsianOriginFruitFactory } from './creational_patterns/index'
-import { builderClient, factoryClient, fruitClient, prototypeClient, singletonClient } from './creational_patterns/examples'
+// import { AmericanOriginFruitFactory, AsianOriginFruitFactory } from './creational_patterns/index'
+// import { builderClient, factoryClient, fruitClient, prototypeClient, singletonClient } from './creational_patterns/examples'
 
-console.log('\nDemo: builder')
-builderClient()
+// Creational Patterns
+// console.log('\nDemo: builder')
+// builderClient()
 
-console.log('\nDemo: factory method')
-factoryClient()
+// console.log('\nDemo: factory method')
+// factoryClient()
 
-console.log('\nDemo: abstract factory')
-fruitClient(new AsianOriginFruitFactory());
-fruitClient(new AmericanOriginFruitFactory());
+// console.log('\nDemo: abstract factory')
+// fruitClient(new AsianOriginFruitFactory());
+// fruitClient(new AmericanOriginFruitFactory());
 
-console.log('\nDemo: prototype')
-prototypeClient()
+// console.log('\nDemo: prototype')
+// prototypeClient()
 
-console.log('\nDemo: singleton')
-singletonClient()
+// console.log('\nDemo: singleton')
+// singletonClient()
+
+import { adapterClient } from './structural_patterns/examples'
+
+console.log('\nDemo: adapter')
+adapterClient();
