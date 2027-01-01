@@ -1,0 +1,14 @@
+import { IteratorPatternRoster, TeamMember } from "../behavioral_patterns";
+
+export function iteratorClient() {
+    let m1 = new TeamMember("Jon", 22, "Forward");
+    let m2 = new TeamMember("Jack", 25, "Point Guard");
+    let m3 = new TeamMember("James", 33, "Shooting Guard");
+
+    let roster = new IteratorPatternRoster([m1, m2, m3]);
+    let iter = roster.getIterator();
+
+    while (iter.hasNext()) {
+        iter.next()?.printMemberInfo();
+    }
+}

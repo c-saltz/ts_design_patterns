@@ -1,3 +1,6 @@
+// Creatational Patterns
+// --------------------------------------------------------------------------
+
 // import { AmericanOriginFruitFactory, AsianOriginFruitFactory } from './creational_patterns/index'
 // import { builderClient, factoryClient, fruitClient, prototypeClient, singletonClient } from './creational_patterns/examples'
 
@@ -18,17 +21,30 @@
 // console.log('\nDemo: singleton')
 // singletonClient()
 
-import { adapterClient, compositeClient, decoratorClient, facadeClient } from './structural_patterns/examples'
+// --------------------------------------------------------------------------
+// Structural Patterns
+// --------------------------------------------------------------------------
 
-console.log('\nDemo: adapter');
-adapterClient();
+// import { adapterClient, compositeClient, decoratorClient, facadeClient } from './structural_patterns/examples'
+
+// console.log('\nDemo: adapter');
+// adapterClient();
 
 
-console.log('\nDemo: composite');
-compositeClient();
+// console.log('\nDemo: composite');
+// compositeClient();
 
-console.log('\nDemo: decorator');
-decoratorClient();
+// console.log('\nDemo: decorator');
+// decoratorClient();
 
-console.log('\nDemo: facade');
-facadeClient();
+// console.log('\nDemo: facade');
+// facadeClient();
+
+// --------------------------------------------------------------------------
+// Behavioral Patterns
+// --------------------------------------------------------------------------
+
+import { iteratorClient } from './behavioral_patterns/examples'
+
+console.log('\nDemo: iterator');
+iteratorClient();
