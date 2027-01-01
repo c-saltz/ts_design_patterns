@@ -1,4 +1,4 @@
-import { IteratorPatternRoster, TeamMember } from "../behavioral_patterns";
+import { CircleState, IteratorPatternRoster, RectangleState, Shape, TeamMember } from "../behavioral_patterns";
 
 export function iteratorClient() {
     let m1 = new TeamMember("Jon", 22, "Forward");
@@ -11,4 +11,14 @@ export function iteratorClient() {
     while (iter.hasNext()) {
         iter.next()?.printMemberInfo();
     }
+}
+
+export function stateClient() {
+    let circle = new Shape(new CircleState());
+    circle.draw();
+    circle.erase();
+
+    let rectangle = new Shape(new RectangleState());
+    rectangle.draw();
+    rectangle.erase();
 }
