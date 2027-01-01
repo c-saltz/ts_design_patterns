@@ -1,4 +1,4 @@
-import { Burger, BurgerBuilder } from './builder_pattern'
+import { BurgerBuilder, ConcreteFurnitureFactory } from './index';
 
 // Builder
 export function builderClient() {
@@ -6,4 +6,15 @@ export function builderClient() {
     everythingBurgerBuilder.addCheese().addBacon().addLettuce().addTomato();
     const everythignBurger = everythingBurgerBuilder.build();
     console.log(everythignBurger.showDetails())
+}
+
+// Factory Method
+export function factoryClient() {
+    const factory = new ConcreteFurnitureFactory();
+
+    const chair = factory.createFurniture('chair');
+    chair.assemble();
+
+    const desk = factory.createFurniture('desk');
+    desk.assemble();
 }
