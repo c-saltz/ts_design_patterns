@@ -5,6 +5,13 @@
 // When?
 // - Want to use a specific class but it's incompatible with the rest
 // - Want to reuse subclasses that do not have common functionality
+// Types
+// - Object adapter: 
+//        Implements interface one object and wraps the other object into itself.
+// - Class adapter: 
+//        The adapter inherits from both objects at the same time. 
+//        Only work in the languages that allow multiple inheritance. 
+
 export abstract class Platform {
     abstract postMedia(): void
 }

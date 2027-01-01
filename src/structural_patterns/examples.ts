@@ -1,4 +1,4 @@
-import { IceCream, Instagram, Publisher, Roster, Sprinkles, Syrup, TeamMember, TikTok, TikTokAdapter } from './index'
+import { FacadePublisher, IceCream, Instagram, Publisher, Roster, Sprinkles, Syrup, TeamMember, TikTok, TikTokAdapter } from './index'
 
 export function adapterClient() {
     let publisher = new Publisher();
@@ -33,4 +33,9 @@ export function decoratorClient() {
 
     let iceCreamWithSprinklesAndChocolate = new Syrup(iceCreamWithSprinkles);
     iceCreamWithSprinklesAndChocolate.makeIceCream();
+}
+
+export function facadeClient() {
+    const pub = new FacadePublisher();
+    pub.publish()
 }

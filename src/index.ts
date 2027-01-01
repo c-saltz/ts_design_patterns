@@ -18,7 +18,7 @@
 // console.log('\nDemo: singleton')
 // singletonClient()
 
-import { adapterClient, compositeClient, decoratorClient } from './structural_patterns/examples'
+import { adapterClient, compositeClient, decoratorClient, facadeClient } from './structural_patterns/examples'
 
 console.log('\nDemo: adapter');
 adapterClient();
@@ -29,3 +29,6 @@ compositeClient();
 
 console.log('\nDemo: decorator');
 decoratorClient();
+
+console.log('\nDemo: facade');
+facadeClient();
