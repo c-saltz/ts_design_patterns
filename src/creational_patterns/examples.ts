@@ -1,4 +1,4 @@
-import { BurgerBuilder, Circle, ConcreteFurnitureFactory, FruitFactory } from './index';
+import { BurgerBuilder, Circle, ConcreteFurnitureFactory, Database, FruitFactory } from './index';
 
 // Builder
 export function builderClient() {
@@ -34,4 +34,11 @@ export function prototypeClient(){
 
     greenCircle.print()
     greenCircleClone.print()
+}
+
+// Singleton
+export function singletonClient() {
+    for (let i = 0; i < 5; i++) {
+        Database.getInstance();
+    }
 }
