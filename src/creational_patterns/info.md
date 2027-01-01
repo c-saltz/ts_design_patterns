@@ -19,5 +19,5 @@ Used to manage object creation within your system.
 1. Builder: step-by-step construction of a complex object
 2. Factory Method: delegate to subclasses. hides the construction of one product. uses encapsulation to delegate responsibility.
 3. Abstract Factory: interface for creating families w/o naming concrete classes. hides the construction of a family of similar product. uses composition to delegate responsibility to the subclasses.
-4. Prototype: cloning insteading constructing from scratch
+4. Prototype: cloning an existing one instead constructing a new one from scratch
 5. Singleton: ensure one instance is created

@@ -1,4 +1,4 @@
-import { BurgerBuilder, ConcreteFurnitureFactory, FruitFactory } from './index';
+import { BurgerBuilder, Circle, ConcreteFurnitureFactory, FruitFactory } from './index';
 
 // Builder
 export function builderClient() {
@@ -25,4 +25,13 @@ export function fruitClient(factory: FruitFactory) {
     apple.color();
     const grapes = factory.createGrapes();
     grapes.color();
+}
+
+// Prototype
+export function prototypeClient(){
+    const greenCircle = new Circle('green');
+    const greenCircleClone = greenCircle.clone();
+
+    greenCircle.print()
+    greenCircleClone.print()
 }

@@ -1,5 +1,5 @@
 import { AmericanOriginFruitFactory, AsianOriginFruitFactory } from './creational_patterns/index'
-import { builderClient, factoryClient, fruitClient } from './creational_patterns/examples'
+import { builderClient, factoryClient, fruitClient, prototypeClient } from './creational_patterns/examples'
 
 console.log('\nDemo: builder')
 builderClient()
@@ -10,3 +10,6 @@ factoryClient()
 console.log('\nDemo: abstract factory')
 fruitClient(new AsianOriginFruitFactory());
 fruitClient(new AmericanOriginFruitFactory());
+
+console.log('\nDemo: prototype')
+prototypeClient()
