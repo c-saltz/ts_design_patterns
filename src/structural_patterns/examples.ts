@@ -1,4 +1,4 @@
-import { Instagram, Publisher, Roster, TeamMember, TikTok, TikTokAdapter } from './index'
+import { IceCream, Instagram, Publisher, Roster, Sprinkles, Syrup, TeamMember, TikTok, TikTokAdapter } from './index'
 
 export function adapterClient() {
     let publisher = new Publisher();
@@ -23,4 +23,14 @@ export function compositeClient() {
     roster.add(member3);
 
     roster.printMemberInfo();
+}
+
+export function decoratorClient() {
+    let iceCream = new IceCream('Chocolate');
+
+    let iceCreamWithSprinkles = new Sprinkles(iceCream);
+    iceCreamWithSprinkles.makeIceCream()
+
+    let iceCreamWithSprinklesAndChocolate = new Syrup(iceCreamWithSprinkles);
+    iceCreamWithSprinklesAndChocolate.makeIceCream();
 }
