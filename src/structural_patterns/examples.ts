@@ -1,4 +1,4 @@
-import { Instagram, Publisher, TikTok, TikTokAdapter } from './index'
+import { Instagram, Publisher, Roster, TeamMember, TikTok, TikTokAdapter } from './index'
 
 export function adapterClient() {
     let publisher = new Publisher();
@@ -10,4 +10,17 @@ export function adapterClient() {
     let tt = new TikTok();
     let ttAdapter = new TikTokAdapter(tt);
     publisher.publishContentOnPlatform(ttAdapter);
+}
+
+export function compositeClient() {
+    let member1 = new TeamMember("Jack Roket", 5, "Forward");
+    let member2 = new TeamMember("Bob Will", 3, "Point Guard");
+    let member3 = new TeamMember("Billy Banks", 29, "Shooting Guard");
+
+    let roster = new Roster("Bobcats");
+    roster.add(member1);
+    roster.add(member2);
+    roster.add(member3);
+
+    roster.printMemberInfo();
 }
