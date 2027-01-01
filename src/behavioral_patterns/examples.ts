@@ -1,4 +1,4 @@
-import { CircleState, IteratorPatternRoster, RectangleState, Shape, TeamMember } from "../behavioral_patterns";
+import { CircleState, IteratorPatternRoster, RectangleState, SUV, Sedan, Shape, TeamMember } from "../behavioral_patterns";
 
 export function iteratorClient() {
     let m1 = new TeamMember("Jon", 22, "Forward");
@@ -21,4 +21,12 @@ export function stateClient() {
     let rectangle = new Shape(new RectangleState());
     rectangle.draw();
     rectangle.erase();
+}
+
+export function templateMethodClient() {
+    let sedan = new Sedan();
+    sedan.run();
+
+    let suv = new SUV();
+    suv.run();
 }
