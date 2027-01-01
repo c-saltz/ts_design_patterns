@@ -1,2 +1,3 @@
 export * from './builder_pattern';
 export * from './factory_method_pattern';
+export * from './abstract_factory_pattern';

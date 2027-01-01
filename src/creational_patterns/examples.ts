@@ -1,4 +1,4 @@
-import { BurgerBuilder, ConcreteFurnitureFactory } from './index';
+import { BurgerBuilder, ConcreteFurnitureFactory, FruitFactory } from './index';
 
 // Builder
 export function builderClient() {
@@ -17,4 +17,12 @@ export function factoryClient() {
 
     const desk = factory.createFurniture('desk');
     desk.assemble();
+}
+
+// Abstract Factory
+export function fruitClient(factory: FruitFactory) {
+    const apple = factory.createApple();
+    apple.color();
+    const grapes = factory.createGrapes();
+    grapes.color();
 }
