@@ -1,4 +1,4 @@
-import { AddPassengerCommand, CircleState, Invoker, IteratorPatternRoster, MoveTrainCommand, RectangleState, SUV, Sedan, Shape, TeamMember, Train } from "../behavioral_patterns";
+import { AddPassengerCommand, CircleState, FedExPackage, Invoker, IteratorPatternRoster, MoveTrainCommand, PackageManager, RectangleState, SUV, Sedan, Shape, TeamMember, Train, UPSPackage } from "../behavioral_patterns";
 
 export function iteratorClient() {
     let m1 = new TeamMember("Jon", 22, "Forward");
@@ -42,4 +42,16 @@ export function commandClient() {
     invoker.executeCommand(train);
     invoker.setCommand(moveTrainCommand);
     invoker.executeCommand(train);
+}
+
+export function mediatorClient() {
+    let packageManager = new PackageManager(true);
+
+    let upsPackage = new UPSPackage(packageManager);
+    let fedexPackage = new FedExPackage(packageManager);
+
+    upsPackage.ship();
+    fedexPackage.ship();
+    upsPackage.deliver();
+    fedexPackage.deliver();
 }
