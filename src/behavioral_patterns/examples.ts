@@ -1,4 +1,4 @@
-import { CircleState, IteratorPatternRoster, RectangleState, SUV, Sedan, Shape, TeamMember } from "../behavioral_patterns";
+import { AddPassengerCommand, CircleState, Invoker, IteratorPatternRoster, MoveTrainCommand, RectangleState, SUV, Sedan, Shape, TeamMember, Train } from "../behavioral_patterns";
 
 export function iteratorClient() {
     let m1 = new TeamMember("Jon", 22, "Forward");
@@ -29,4 +29,17 @@ export function templateMethodClient() {
 
     let suv = new SUV();
     suv.run();
+}
+
+export function commandClient() {
+    let train = new Train("ChooChoo", "Bkk", []);
+
+    let addPassengerCommand = new AddPassengerCommand("Alice");
+    let moveTrainCommand = new MoveTrainCommand("Station B");
+
+    let invoker = new Invoker();
+    invoker.setCommand(addPassengerCommand);
+    invoker.executeCommand(train);
+    invoker.setCommand(moveTrainCommand);
+    invoker.executeCommand(train);
 }

@@ -44,7 +44,7 @@
 // Behavioral Patterns
 // --------------------------------------------------------------------------
 
-import { iteratorClient, stateClient, templateMethodClient } from './behavioral_patterns/examples'
+import { commandClient, iteratorClient, stateClient, templateMethodClient } from './behavioral_patterns/examples'
 
 console.log('\nDemo: iterator');
 iteratorClient();
@@ -54,3 +54,6 @@ stateClient();
 
 console.log('\nDemo: template method');
 templateMethodClient();
+
+console.log('\nDemo: command');
+commandClient();
