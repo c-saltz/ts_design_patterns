@@ -1,4 +1,4 @@
-import { AddPassengerCommand, CircleState, FedExPackage, Invoker, IteratorPatternRoster, MoveTrainCommand, PackageManager, RectangleState, SUV, Sedan, Shape, TeamMember, Train, UPSPackage } from "../behavioral_patterns";
+import { AddPassengerCommand, CircleState, FedExPackage, Invoker, IteratorPatternRoster, MediaLibrary, MediaPlayer, MoveTrainCommand, PackageManager, RectangleState, SUV, Sedan, Shape, TeamMember, Train, UPSPackage } from "../behavioral_patterns";
 
 export function iteratorClient() {
     let m1 = new TeamMember("Jon", 22, "Forward");
@@ -54,4 +54,22 @@ export function mediatorClient() {
     fedexPackage.ship();
     upsPackage.deliver();
     fedexPackage.deliver();
+}
+
+export function observerClient() {
+    let lib = new MediaLibrary();
+
+    let p1 = new MediaPlayer();
+    lib.attach(p1);
+
+    let p2 = new MediaPlayer();
+    lib.attach(p2);
+
+    let p3 = new MediaPlayer();
+    lib.attach(p3);
+
+    lib.addMediaPlayer("video.mp4");
+    lib.addMediaPlayer("video.mp3");
+
+    lib.detach(p2)
 }
