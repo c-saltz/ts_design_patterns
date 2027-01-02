@@ -1,4 +1,4 @@
-import { AddPassengerCommand, CircleState, FedExPackage, Invoker, IteratorPatternRoster, MediaLibrary, MediaPlayer, MoveTrainCommand, PackageManager, RectangleState, SUV, Sedan, Shape, TeamMember, Train, UPSPackage } from "../behavioral_patterns";
+import { AddPassengerCommand, BarkStrategy, Cat, CircleState, Context, Dog, FedExPackage, Invoker, IteratorPatternRoster, MediaLibrary, MediaPlayer, MoveTrainCommand, PackageManager, RectangleState, SUV, Sedan, Shape, SpeakStrategy, TeamMember, Train, UPSPackage } from "../behavioral_patterns";
 
 export function iteratorClient() {
     let m1 = new TeamMember("Jon", 22, "Forward");
@@ -72,4 +72,18 @@ export function observerClient() {
     lib.addMediaPlayer("video.mp3");
 
     lib.detach(p2)
+}
+
+export function strategyClient() {
+    let cat = new Cat();
+    let dog = new Dog();
+
+    let speakStrategy = new SpeakStrategy(cat);
+    let barkStrategy = new BarkStrategy(dog);
+
+    let context = new Context(speakStrategy);
+    console.log(context.executeStrategy());
+
+    context.setStrategy(barkStrategy);
+    console.log(context.executeStrategy());
 }
